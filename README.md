@@ -15,6 +15,6 @@ An interactive web application built to help users explore and customize eco-fri
 * **Deployment:** Streamlit Community Cloud
 
 ## 🚀 Getting Started
-1. Clone the repository.
-2. Install the required dependencies (e.g., `pip install -r requirements.txt`).
-3. Start the application locally using `streamlit run <your_main_script>.py`.
+1. Clone the repository: `git clone https://github.com/khurramrashidd/Sustainable-Products-Customization-App-Engine.git`
+2. Install the required dependencies with `pip install -r requirements.txt`.
+3. Start the application locally using `streamlit run main.py`.
